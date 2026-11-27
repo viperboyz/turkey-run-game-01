@@ -1,3 +1,7 @@
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/viperboyz/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/viperboyz/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
 # Turkey Run — The Great Thanksgiving Escape
 
 A complete, original turkey escape game for the make.fun bounty
@@ -60,3 +64,7 @@ Taken in headless Chrome at 1280×720 from the staged `?shot=` modes:
 ## License
 
 MIT. See `LICENSE`.
+
+---
+
+Built for the [Turkey Run Game bounty](https://make.fun/bounty/turkey-run-game-01) on make.fun. Referral code: 2dk872m6.
